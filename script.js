@@ -1,0 +1,1 @@
+alert("Ficheiro JS adicionado")
